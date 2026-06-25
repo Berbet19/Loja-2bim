@@ -1,0 +1,14 @@
+D:\2°ANO\Loja-2bim-DS\obj\Debug\net8.0\Loja-2bim-DS.GeneratedMSBuildEditorConfig.editorconfig
+D:\2°ANO\Loja-2bim-DS\obj\Debug\net8.0\Loja-2bim-DS.AssemblyInfoInputs.cache
+D:\2°ANO\Loja-2bim-DS\obj\Debug\net8.0\Loja-2bim-DS.AssemblyInfo.cs
+D:\2°ANO\Loja-2bim-DS\obj\Debug\net8.0\Loja-2bim-DS.csproj.CoreCompileInputs.cache
+D:\2°ANO\Loja-2bim-DS\bin\Debug\net8.0\Loja-2bim-DS.exe
+D:\2°ANO\Loja-2bim-DS\bin\Debug\net8.0\Loja-2bim-DS.deps.json
+D:\2°ANO\Loja-2bim-DS\bin\Debug\net8.0\Loja-2bim-DS.runtimeconfig.json
+D:\2°ANO\Loja-2bim-DS\bin\Debug\net8.0\Loja-2bim-DS.dll
+D:\2°ANO\Loja-2bim-DS\bin\Debug\net8.0\Loja-2bim-DS.pdb
+D:\2°ANO\Loja-2bim-DS\obj\Debug\net8.0\Loja-2bim-DS.dll
+D:\2°ANO\Loja-2bim-DS\obj\Debug\net8.0\refint\Loja-2bim-DS.dll
+D:\2°ANO\Loja-2bim-DS\obj\Debug\net8.0\Loja-2bim-DS.pdb
+D:\2°ANO\Loja-2bim-DS\obj\Debug\net8.0\Loja-2bim-DS.genruntimeconfig.cache
+D:\2°ANO\Loja-2bim-DS\obj\Debug\net8.0\ref\Loja-2bim-DS.dll

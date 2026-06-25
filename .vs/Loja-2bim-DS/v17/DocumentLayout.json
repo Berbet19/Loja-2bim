@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\2\u00B0ANO\\Loja-2bim-DS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|e:\\2\u00B0ano\\loja-2bim-ds\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|solutionrelative:models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|e:\\2\u00B0ano\\loja-2bim-ds\\models\\vendedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|solutionrelative:models\\vendedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|e:\\2\u00B0ano\\loja-2bim-ds\\models\\vendas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|solutionrelative:models\\vendas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|e:\\2\u00B0ano\\loja-2bim-ds\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|e:\\2\u00B0ano\\loja-2bim-ds\\models\\produtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|solutionrelative:models\\produtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|e:\\2\u00B0ano\\loja-2bim-ds\\models\\logradouro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|solutionrelative:models\\logradouro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|e:\\2\u00B0ano\\loja-2bim-ds\\models\\fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|solutionrelative:models\\fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|e:\\2\u00B0ano\\loja-2bim-ds\\models\\empresa_fornecimento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|solutionrelative:models\\empresa_fornecimento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|e:\\2\u00B0ano\\loja-2bim-ds\\models\\estoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|solutionrelative:models\\estoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|e:\\2\u00B0ano\\loja-2bim-ds\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|solutionrelative:models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|e:\\2\u00B0ano\\loja-2bim-ds\\loja-2bim-ds.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D9E0DE83-0B0C-4BE0-9025-8649B2A64D6A}|Loja-2bim-DS.csproj|solutionrelative:loja-2bim-ds.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Fornecedor.cs",
+              "DocumentMoniker": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Fornecedor.cs",
+              "RelativeDocumentMoniker": "models\\Fornecedor.cs",
+              "ToolTip": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Fornecedor.cs",
+              "RelativeToolTip": "models\\Fornecedor.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:06:28.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Logradouro.cs",
+              "DocumentMoniker": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Logradouro.cs",
+              "RelativeDocumentMoniker": "models\\Logradouro.cs",
+              "ToolTip": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Logradouro.cs",
+              "RelativeToolTip": "models\\Logradouro.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAFwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:07:08.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Produtos.cs",
+              "DocumentMoniker": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Produtos.cs",
+              "RelativeDocumentMoniker": "models\\Produtos.cs",
+              "ToolTip": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Produtos.cs",
+              "RelativeToolTip": "models\\Produtos.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:12:47.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Usuario.cs",
+              "RelativeDocumentMoniker": "models\\Usuario.cs",
+              "ToolTip": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Usuario.cs",
+              "RelativeToolTip": "models\\Usuario.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:11:28.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Vendas.cs",
+              "DocumentMoniker": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Vendas.cs",
+              "RelativeDocumentMoniker": "models\\Vendas.cs",
+              "ToolTip": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Vendas.cs",
+              "RelativeToolTip": "models\\Vendas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:10:56.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Vendedor.cs",
+              "DocumentMoniker": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Vendedor.cs",
+              "RelativeDocumentMoniker": "models\\Vendedor.cs",
+              "ToolTip": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Vendedor.cs",
+              "RelativeToolTip": "models\\Vendedor.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:06:04.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Categoria.cs",
+              "RelativeDocumentMoniker": "models\\Categoria.cs",
+              "ToolTip": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Categoria.cs",
+              "RelativeToolTip": "models\\Categoria.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:13:17.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Empresa_Fornecimento.cs",
+              "DocumentMoniker": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Empresa_Fornecimento.cs",
+              "RelativeDocumentMoniker": "models\\Empresa_Fornecimento.cs",
+              "ToolTip": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Empresa_Fornecimento.cs",
+              "RelativeToolTip": "models\\Empresa_Fornecimento.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAADoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:09:52.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Estoque.cs",
+              "DocumentMoniker": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Estoque.cs",
+              "RelativeDocumentMoniker": "models\\Estoque.cs",
+              "ToolTip": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Estoque.cs",
+              "RelativeToolTip": "models\\Estoque.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAqwF4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:11:55.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Cliente.cs",
+              "RelativeDocumentMoniker": "models\\Cliente.cs",
+              "ToolTip": "E:\\2\u00B0ANO\\Loja-2bim-DS\\models\\Cliente.cs",
+              "RelativeToolTip": "models\\Cliente.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACYAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:13:30.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Loja-2bim-DS",
+              "DocumentMoniker": "E:\\2\u00B0ANO\\Loja-2bim-DS\\Loja-2bim-DS.csproj",
+              "RelativeDocumentMoniker": "Loja-2bim-DS.csproj",
+              "ToolTip": "E:\\2\u00B0ANO\\Loja-2bim-DS\\Loja-2bim-DS.csproj",
+              "RelativeToolTip": "Loja-2bim-DS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-18T12:05:24.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
